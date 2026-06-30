@@ -1,0 +1,39 @@
+[
+    {
+        "index": 0,
+        "timestamp": "30-06-2026 12:59:00",
+        "transactions": [
+            "Genesis Block"
+        ],
+        "previous_hash": "0",
+        "nonce": 702,
+        "hash": "00008c54acd617acfd71628594e3448039fd9a2b34fbf1e994306d09bb3980bc"
+    },
+    {
+        "index": 1,
+        "timestamp": "30-06-2026 12:59:00",
+        "transactions": [
+            {
+                "sender": "5432608c24c5cafa9cc5c3ec904915bae1166d82ac70d6ece72e30a8f133ac39",
+                "receiver": "ec91f4b24d62b964ebf176cc9837eba49ba876fff241150278a0bb28e33301ca",
+                "amount": 500,
+                "signature": "7a6544ff41fa65cee46e9da5122bfc563815608373aa9335e1a7aef6972e8026"
+            },
+            {
+                "sender": "ec91f4b24d62b964ebf176cc9837eba49ba876fff241150278a0bb28e33301ca",
+                "receiver": "5432608c24c5cafa9cc5c3ec904915bae1166d82ac70d6ece72e30a8f133ac39",
+                "amount": 200,
+                "signature": "482856bb96865855e38ba5305bc8965adf5542b602ed29e0b337ea442d2863c5"
+            },
+            {
+                "sender": "SYSTEM",
+                "receiver": "4fa8c0b8341fa09525cc9768720978373a0b5831ed5a663cf9e0e6902cbda989",
+                "amount": 50,
+                "signature": "SYSTEM"
+            }
+        ],
+        "previous_hash": "00008c54acd617acfd71628594e3448039fd9a2b34fbf1e994306d09bb3980bc",
+        "nonce": 70936,
+        "hash": "0000b03285221ad1603a97bf23c794e9a87ac123635171c951417aae168d4ccc"
+    }
+]
